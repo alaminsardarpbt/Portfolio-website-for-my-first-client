@@ -5,7 +5,6 @@
     margin: 0 auto;
     padding: 10px 4%;
 }
-
 .nav-menu {
     display: flex;
     align-items: center;
@@ -13,7 +12,6 @@
     gap: 60px;
     font-size: 20px;
 }
-
 .nav-connect {
     padding: 20px 40px;
     border-radius: 50px;
@@ -22,32 +20,33 @@
     cursor: pointer;
     transition: transform 0.3s ease;
 }
-
 .nav-connect:hover {
     transform: scale(1.05);
 }
-
 .nav-menu li {
     display: flex;
     flex-direction: column;
     gap: 5px;
     cursor: pointer;
 }
-
 .nav-menu li img {
     display: flex;
     margin: auto;
 }
-
+.navbar h1 {
+    font-size: 30px;
+    background: linear-gradient(270deg, #DF8908 80%, #B415FF 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
 .anchor-link {
     text-decoration: none;
     color: white;
 }
-
-.nav-mob-open{
-    display: none;        
+.nav-mob-open {
+    display: none;
 }
-
 .nav-mob-close {
     display: none;
 }
@@ -60,7 +59,6 @@
     .nav-connect {
         display: none;
     }
-
     .nav-mob-open {
         display: block;
         position: fixed;
@@ -93,6 +91,4 @@
         flex-direction: row;
         gap: 20px;
     }
-    
-
 }
